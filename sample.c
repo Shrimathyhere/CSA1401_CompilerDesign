@@ -1,1 +1,7 @@
-Enter a string: abc is abc and abc is easy
+int main()
+{
+    int a = 10;
+    int b = 20;
+    a = a + b;
+    return 0;
+}
